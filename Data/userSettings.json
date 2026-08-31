@@ -1,0 +1,26 @@
+[
+  {
+    "userId": "user001",
+    "language": "UR",
+    "notificationsEnabled": false,
+    "timezone": "Asia/Karachi",
+    "createdAt": "2026-08-28T11:14:43.907Z",
+    "updatedAt": "2026-08-28T11:17:58.478Z"
+  },
+  {
+    "userId": "user002",
+    "language": "UR",
+    "notificationsEnabled": false,
+    "timezone": "Asia/Karachi",
+    "createdAt": "2026-08-28T11:33:03.144Z",
+    "updatedAt": "2026-08-28T11:33:03.144Z"
+  },
+  {
+    "userId": "user003",
+    "language": "EN",
+    "notificationsEnabled": true,
+    "timezone": "Asia/Karachi",
+    "createdAt": "2026-08-31T11:03:19.266Z",
+    "updatedAt": "2026-08-31T11:09:22.286Z"
+  }
+]
